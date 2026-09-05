@@ -1,6 +1,6 @@
 {
-  "version": "6.8.5",
-  "download_url": "https://github.com/sonmt-cyber/Timmy-download/releases/download/v6.8.5/Timmy-Style-Edition-v6.8.5-updater-same-port-test.exe",
-  "sha256": "c160cf82968cd99cd6c4196605516a08ae945fb390c7f28000dab81d6a0d857d",
-  "notes": "Updater same-port reconnect test. The restarted app reuses the previous local port; no theme or downloader feature changes."
+  "version": "7.0.5",
+  "download_url": "https://github.com/sonmt-cyber/Timmy-download/releases/download/v7.0.5/Timmy-The-Downloader-v7.0.5.exe",
+  "sha256": "360790b7cea6fece3a1b3f44c8ccd1b13e112c7f6f6b2ee91254f275f1741afd",
+  "notes": "Updater transaction test: version-only release 7.0.5."
 }
