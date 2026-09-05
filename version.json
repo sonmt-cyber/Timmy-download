@@ -1,6 +1,6 @@
 {
   "version": "7.0.5",
   "download_url": "https://github.com/sonmt-cyber/Timmy-download/releases/download/v7.0.5/Timmy-The-Downloader-v7.0.5.exe",
-  "sha256": "9ae3b98f53c4aa1e58dca9ce0168eaf025e1cd4ee1721399ebb7ac52f35aa8e0",
-  "notes": "Updater transaction test: same-folder replacement with isolated runtime."
+  "sha256": "45471b075b40a8c85f52324d5eb419f28a35800c56255f6faddef3b593912d73",
+  "notes": "Updater mới: tải bản đã xác minh vào cùng thư mục và tự mở Explorer; không tự tắt app."
 }
